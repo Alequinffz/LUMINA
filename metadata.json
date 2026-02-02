@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI",
+  "description": "Editor de fotos profissional com IA e espaço de trabalho criativo, apresentando ferramentas generativas avançadas, análise de imagem e fluxos de edição integrados.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
